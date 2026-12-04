@@ -230,7 +230,7 @@ def productExceptSelf(nums: list[int]) -> list[int]:
         suffix *= nums[i]
     # TODO: Return output array.
     return answer
-    pass
+    # pass
 
 
 if __name__ == "__main__":
