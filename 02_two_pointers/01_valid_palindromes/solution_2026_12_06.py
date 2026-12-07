@@ -121,7 +121,7 @@ def isPalindrome(s: str) -> bool:
     # --------------------------------------------------------
 
     # Your code here
-        if s[left].islower() != s[right].islower():
+        if s[left].lower() != s[right].lower():
             return False
 
     # --------------------------------------------------------
