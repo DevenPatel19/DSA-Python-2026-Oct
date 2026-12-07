@@ -103,44 +103,39 @@ def isPalindrome(s: str) -> bool:
     # --------------------------------------------------------
 
     # Your code here
-    left = 0
-    right = len(s)-1
+    
 
     # --------------------------------------------------------
     # STEP 2: Move pointers past non-alphanumeric characters
     # --------------------------------------------------------
 
     # Your code here
-    while left < right:
+    
         # Skip non-alphanumeric characters on the left
-        while left < right and not s[left].isalnum():
-            left += 1
+        
 
         # Skip non-alphanumeric characters on the right
-        while left < right and not s[right].isalnum():
-            right -= 1
+       
         
     # --------------------------------------------------------
     # STEP 3: Compare characters (ignore case)
     # --------------------------------------------------------
 
-        if s[left].lower() != s[right].lower():
-            return False
+       
 
     # --------------------------------------------------------
     # STEP 4: Move pointers toward each other
     # --------------------------------------------------------
 
         # Your code here
-        right -= 1
-        left += 1
+       
 
     # --------------------------------------------------------
     # STEP 5: Return the result
     # --------------------------------------------------------
 
     # Your code here
-    return True
+    
 
 
 # ------------------------------------------------------------
